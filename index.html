@@ -460,7 +460,6 @@ function navHtml(view){
       '<a href="#about"' + (v==="about" ? ' aria-current="page"' : '') + '>About</a>' +
     '</nav>' +
     '<div class="nav-actions"><button class="search-btn" type="button" data-cmdk aria-label="Search the site">' + ICON.search + 'Search <kbd>' + KEY + '</kbd></button>' +
-    (latestPost() ? '<span class="nav-sep" aria-hidden="true"></span><a class="nav-cta" href="#post-' + esc(latestPost().id) + '"><span class="pulse"></span><span>Latest<span class="cta-long"> ' + (latestPost().kind === "video" ? "video" : "post") + '</span></span><span class="arr">→</span></a>' : '') +
     '<button class="icon-btn" type="button" data-cmdk aria-label="Search the site">' + ICON.search + '</button>' +
     '<button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="' + ui.menu + '" aria-controls="overlay"><span class="bars"><span></span><span></span></span></button></div>' +
     '</div></header>' +
